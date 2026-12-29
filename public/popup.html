@@ -14,7 +14,7 @@
         <!-- Reenable if headers will make sense -->
         <!-- <div class="config-section-title">Card Numbers</div> -->
         <div class="config-row">
-          <div class="config-label">Card Counters</div>
+          <label class="config-label" for="card-counters-active">Card Counters</label>
           <div class="config-control">
             <label class="switch">
               <input type="checkbox" id="card-counters-active" />
@@ -23,7 +23,7 @@
           </div>
         </div>
         <div class="config-row">
-          <div class="config-label">Card Numbers</div>
+          <label class="config-label" for="card-numbers-active">Card Numbers</label>
           <div class="config-control">
             <label class="switch">
               <input type="checkbox" id="card-numbers-active" />
@@ -32,7 +32,7 @@
           </div>
         </div>
         <div class="config-row">
-          <div class="config-label">Bold</div>
+          <label class="config-label" for="card-numbers-bold">Bold</label>
           <div class="config-control">
             <label class="switch">
               <input type="checkbox" id="card-numbers-bold" />
@@ -41,13 +41,13 @@
           </div>
         </div>
         <div class="config-row">
-          <div class="config-label">Format</div>
+          <label class="config-label" for="number-format">Format</label>
           <div class="config-control">
             <input type="text" id="number-format" placeholder="%0" />
           </div>
         </div>
         <div class="config-row">
-          <div class="config-label">Color</div>
+          <label class="config-label" for="number-color">Color</label>
           <div class="config-control">
             <input id="number-color" style="display: none" />
           </div>
@@ -61,13 +61,15 @@
         <div class="config-row">
           <div class="config-label">
             <div class="tooltip">
-              Excluded Boards
-              <span class="tooltiptext">Add the board ID to this list, separated by ; to exclude it</span>
+              <label for="excludedBoards">Excluded Boards</label>
+              <span class="tooltiptext" id="excludedBoards-tooltip" role="tooltip"
+                >Add the board ID to this list, separated by ; to exclude it</span
+              >
             </div>
           </div>
           <div class="config-control">
             <button class="button add" id="excludedBoards-toggle-btn">(+)</button>
-            <input type="text" id="excludedBoards" />
+            <input type="text" id="excludedBoards" aria-describedby="excludedBoards-tooltip" />
           </div>
         </div>
       </div>
